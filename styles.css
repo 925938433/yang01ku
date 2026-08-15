@@ -1,0 +1,34 @@
+:root{
+  --bg:#0b1221;
+  --panel:#0f1724;
+  --accent:#39ff14;
+  --muted:#aab3c6;
+  --font: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:linear-gradient(180deg,#071021 0%, #071833 100%);
+  font-family:var(--font);
+  color:var(--muted);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+.wrapper{
+  text-align:center;
+  padding:20px;
+}
+h1{color:var(--accent);margin:0 0 10px;font-weight:600}
+canvas{
+  background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.02));
+  border:2px solid rgba(255,255,255,0.04);
+  display:block;
+  margin: 10px auto;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+  cursor: none; /* hide default cursor over game */
+}
+.hint{font-size:13px;color:rgba(170,179,198,0.6);margin:8px 0 0}
